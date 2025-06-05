@@ -61,7 +61,7 @@ So, I decided it was time to dive into something new and exciting. I wanted a cl
 
 In this documentation, I’ll guide you through the entire process—from hardware setup to firmware configuration. Whether you’re a seasoned maker or just curious, this guide has something for everyone. So, let’s get started and transform your 3D printing experience! 🔧✨
 
-**Go to [Wiring](https://github.com/MushuDG/MakerFr_I3-RS32-K/blob/main/Documentation/1_Wiring.md)**
+**Go to [Wiring](https://github.com/MushuDG/MakerFr_I3-RS32-K/wiki/1_Wiring)**
 
 
 ## 📜 License & Credits
