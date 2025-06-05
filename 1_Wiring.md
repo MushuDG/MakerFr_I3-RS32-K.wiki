@@ -79,7 +79,7 @@ You can set the output voltage for the CNC fan to 24V, 12V, or 5V by adjusting t
 
 Once everything is wired and set up, the power supply should start up, and the 40mm fan in the case should begin to spin, indicating that the system is powered on correctly.
 
-To proceed with the installation of the CB1 OS, please follow the instructions in the [CB1 OS Installation Guide](https://github.com/MushuDG/MakerFr_I3-RS32-K/blob/main/Documentation/2_CB1_OS_Installation.md).
+To proceed with the installation of the CB1 OS, please follow the instructions in the [CB1 OS Installation Guide](https://github.com/MushuDG/MakerFr_I3-RS32-K/wiki/2_CB1_OS_Installation).
 
 ## References 📚
 
