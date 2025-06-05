@@ -66,7 +66,7 @@ cd ./Bash-To-ZSH-Initialization
 ./install.sh
 ```
 
-To proceed with the Klipper installation, please follow the instructions in the [Klipper Installation Guide](https://github.com/MushuDG/MakerFr_I3-RS32-K/blob/main/Documentation/3_Klipper_Installation_Guide.md).
+To proceed with the Klipper installation, please follow the instructions in the [Klipper Installation Guide](https://github.com/MushuDG/MakerFr_I3-RS32-K/wiki/3_Klipper_Installation_Guide).
 
 ## References 📚
 
